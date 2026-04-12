@@ -56,7 +56,8 @@ The store wants to keep customer addresses. Propose two architectures for the CU
 **HINT:** search type 1 vs type 2 slowly changing dimensions. 
 
 ```
-Your answer...
+Type 1 overwrites the old address when a customer moves. The record gets updated and the previous address is gone. Simple, but no history.
+Type 2 keeps a new row every time an address changes. Extra columns like is_current, valid_from, and valid_to track which address is the active one. More complex but you never lose past data.
 ```
 
 ***
@@ -188,8 +189,6 @@ Read: Boykis, V. (2019, October 16). _Neural nets are just people all the way do
 **What are some of the ethical issues important to this story?**
 
 Consider, for example, concepts of labour, bias, LLM proliferation, moderating content, intersection of technology and society, ect. 
-
-
 ```
-Your thoughts...
+Boykis's article was a surprising read. Going into it, I assumed that at this point in AI development, models were largely self-sufficient and capable of generating their own training data without significant human input. The reality Boykis describes is quite different. Every layer of a neural network, traced back far enough, rests on a human being making a manual decision. From the Brown Corpus compiled by graduate students in the 1960s, to WordNet built by linguists at Princeton, to millions of images labeled by Amazon Mechanical Turk workers for ImageNet, the foundation of modern AI is deeply human. This raises serious ethical questions about labour. The people doing this foundational work are often invisible, underpaid, and uncredited. Mechanical Turk workers were paid fractions of a cent per image, with no stake in the billion-dollar industry their labour helped build. The bias question is equally concerning. If the people building these datasets brought their own assumptions and blind spots to the work, those biases are now baked into systems we treat as objective. The ImageNet Roulette project made this visible, producing offensive labels for human faces that were not glitches but direct reflections of human judgment embedded in the data. What troubles me most is whether this can actually be fixed. The bias has likely propagated far beyond what any cleanup effort can reach. As AI becomes more embedded in hiring, healthcare, and education, the gap between how these tools are marketed and what they actually are becomes an increasingly serious ethical problem.
 ```
